@@ -26,7 +26,7 @@ export const HorizontalSeparator = ({
       $background={
         variant === SeparatorVariant.DARK
           ? '#e5e5e533'
-          : colorsTokens['gray-100']
+          : 'var(--c--contextuals--border--surface--primary)'
       }
       className="--docs--horizontal-separator"
     />
